@@ -1,0 +1,162 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<!-- ElsaStudio Blazor WASM project embedded into this server -->
+	<ItemGroup>
+		<ProjectReference Include="..\ElsaStudio\ElsaStudio.csproj" />
+	</ItemGroup>
+
+	<!-- ─── Elsa Core ─────────────────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa" Version="3.5.3" />
+		<PackageReference Include="Elsa.EntityFrameworkCore" Version="3.5.3" />
+		<PackageReference Include="Elsa.EntityFrameworkCore.SqlServer" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Alternative EF Core providers (available for switching) ── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.EntityFrameworkCore.PostgreSql" Version="3.5.3" />
+		<PackageReference Include="Elsa.EntityFrameworkCore.MySql" Version="3.5.3" />
+		<PackageReference Include="Elsa.EntityFrameworkCore.Sqlite" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Alternative persistence stacks (optional) ─────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.MongoDb" Version="3.5.3" />
+		<PackageReference Include="Elsa.Dapper" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Elsa Public API + Identity ───────────────────────────── -->
+	<ItemGroup>
+		<!-- Workflow API (FastEndpoints-based REST API) -->
+		<PackageReference Include="Elsa.Workflows.Api" Version="3.5.3" />
+
+		<!-- Identity: user/role management, JWT + API-key auth -->
+		<PackageReference Include="Elsa.Identity" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Activity packs ───────────────────────────────────────── -->
+	<ItemGroup>
+		<!-- Scheduling: Timer, Delay, StartAt, Cron activities -->
+		<PackageReference Include="Elsa.Scheduling" Version="3.5.3" />
+
+		<!-- HTTP activities: Send/receive HTTP requests, webhooks -->
+		<PackageReference Include="Elsa.Http" Version="3.5.3" />
+
+		<!-- Webhooks (outbound) -->
+		<PackageReference Include="Elsa.Webhooks" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── SQL activities (SqlQuery / SqlCommand / SqlSingleValue) ─ -->
+	<!-- Elsa.Sql ships one core package + a client package per DB engine.
+		 All four client packages are referenced so Elsa:SqlActivities:Provider
+		 in appsettings can switch the active client at startup.
+		 NOTE: There is no Elsa.Sql.Oracle package at 3.5.3 (upstream gap). -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.Sql" Version="3.5.3" />
+		<PackageReference Include="Elsa.Sql.SqlServer" Version="3.5.3" />
+		<PackageReference Include="Elsa.Sql.PostgreSql" Version="3.5.3" />
+		<PackageReference Include="Elsa.Sql.MySql" Version="3.5.3" />
+		<PackageReference Include="Elsa.Sql.Sqlite" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Expression languages ─────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.JavaScript" Version="3.5.3" />
+		<PackageReference Include="Elsa.Liquid" Version="3.5.3" />
+		<PackageReference Include="Elsa.CSharp" Version="3.5.3" />
+		<PackageReference Include="Elsa.Python" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Definition management ───────────────────────────────── -->
+	<ItemGroup>
+		<!-- Labels: tag/categorise workflow definitions -->
+		<PackageReference Include="Elsa.Labels" Version="3.5.3" />
+
+		<!-- Alterations: modify running workflow instances at runtime -->
+		<PackageReference Include="Elsa.Alterations" Version="3.5.3" />
+
+		<!-- Environments: dev / staging / prod workflow scopes -->
+		<PackageReference Include="Elsa.Environments" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Multi-tenancy ───────────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.Tenants" Version="3.5.3" />
+		<PackageReference Include="Elsa.Tenants.AspNetCore" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Secrets management ──────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.Secrets.Core" Version="3.5.3" />
+		<PackageReference Include="Elsa.Secrets.Management" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Retention + distributed cache ──────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.Retention" Version="3.5.3" />
+		<PackageReference Include="Elsa.Caching.Distributed" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Observability ───────────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.OpenTelemetry" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Clustering & messaging (enterprise scale) ──────────── -->
+	<ItemGroup>
+		<!-- MassTransit core + transports -->
+		<PackageReference Include="Elsa.MassTransit" Version="3.5.3" />
+		<PackageReference Include="Elsa.MassTransit.RabbitMq" Version="3.5.3" />
+		<PackageReference Include="Elsa.MassTransit.AzureServiceBus" Version="3.5.3" />
+
+		<!-- ProtoActor cluster (virtual actors per workflow instance) -->
+		<PackageReference Include="Elsa.ProtoActor.Core" Version="3.5.3" />
+		<PackageReference Include="Elsa.Workflows.Runtime.ProtoActor" Version="3.5.3" />
+
+		<!-- Native Azure Service Bus activities -->
+		<PackageReference Include="Elsa.AzureServiceBus" Version="3.5.3" />
+
+		<!-- Kafka producer / consumer activities -->
+		<PackageReference Include="Elsa.Kafka" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Scheduling backends (choose one in Program.cs) ─────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.Hangfire" Version="3.5.3" />
+		<PackageReference Include="Elsa.Quartz" Version="3.5.3" />
+		<PackageReference Include="Elsa.Quartz.EntityFrameworkCore.SqlServer" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── AI / Agents ─────────────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Elsa.Agents.Core" Version="3.5.3" />
+		<PackageReference Include="Elsa.Agents.Activities" Version="3.5.3" />
+		<PackageReference Include="Elsa.Agents.Api" Version="3.5.3" />
+	</ItemGroup>
+
+	<!-- ─── Blazor WASM Server hosting ───────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="9.0.8" />
+	</ItemGroup>
+
+	<!-- ─── API Documentation ─────────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+	</ItemGroup>
+
+	<!-- ─── Utilities ─────────────────────────────────────────────── -->
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="9.0.11" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Folder Include="Controllers\" />
+	</ItemGroup>
+
+</Project>

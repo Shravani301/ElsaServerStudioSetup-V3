@@ -1,0 +1,389 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj": {}
+  },
+  "projects": {
+    "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj",
+        "projectName": "ElsaServer",
+        "projectPath": "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj",
+        "packagesPath": "C:\\Users\\KongaShravani\\.nuget\\packages\\",
+        "outputPath": "D:\\ElsaServerAndStudio\\ElsaServer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\KongaShravani\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\ElsaServerAndStudio\\ElsaStudio\\ElsaStudio.csproj": {
+                "projectPath": "D:\\ElsaServerAndStudio\\ElsaStudio\\ElsaStudio.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Elsa": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Agents.Activities": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Agents.Api": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Agents.Core": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Alterations": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.AzureServiceBus": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.CSharp": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Caching.Distributed": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Dapper": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.EntityFrameworkCore.PostgreSql": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Environments": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Hangfire": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Http": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Identity": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.JavaScript": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Kafka": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Labels": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Liquid": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.MassTransit": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.MassTransit.AzureServiceBus": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.MassTransit.RabbitMq": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.MongoDb": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.OpenTelemetry": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.ProtoActor.Core": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Python": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Quartz": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Quartz.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Retention": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Scheduling": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Secrets.Core": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Secrets.Management": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Sql": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Sql.MySql": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Sql.PostgreSql": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Sql.SqlServer": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Sql.Sqlite": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Tenants": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Tenants.AspNetCore": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Webhooks": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Workflows.Api": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Elsa.Workflows.Runtime.ProtoActor": {
+              "target": "Package",
+              "version": "[3.5.3, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.Server": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\ElsaServerAndStudio\\ElsaStudio\\ElsaStudio.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\ElsaServerAndStudio\\ElsaStudio\\ElsaStudio.csproj",
+        "projectName": "ElsaStudio",
+        "projectPath": "D:\\ElsaServerAndStudio\\ElsaStudio\\ElsaStudio.csproj",
+        "packagesPath": "C:\\Users\\KongaShravani\\.nuget\\packages\\",
+        "outputPath": "D:\\ElsaServerAndStudio\\ElsaStudio\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\KongaShravani\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Elsa.Api.Client": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Studio": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Studio.Core.BlazorWasm": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Studio.Login.BlazorWasm": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.7, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.Sdk.WebAssembly.Pack": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.7, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+              "version": "[9.0.7, 9.0.7]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "browser-wasm": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

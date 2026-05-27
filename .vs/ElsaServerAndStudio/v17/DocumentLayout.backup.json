@@ -1,0 +1,434 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ElsaServerAndStudio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\controllers\\applicationmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\controllers\\applicationmanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\elsaserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\elsaserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\elsaserver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\elsaserver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\elsastudio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\elsastudio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|d:\\elsaserverandstudio\\elsastudio\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{570BE3C8-00BD-4166-A2F3-9D9954594252}|ElsaStudio\\ElsaStudio.csproj|solutionrelative:elsastudio\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|d:\\elsaserverandstudio\\elsaserver\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C435B878-9E2D-4D28-A8F3-5F91DF0CD111}|ElsaServer\\ElsaServer.csproj|solutionrelative:elsaserver\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ElsaStudio\\wwwroot\\index.html",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\wwwroot\\index.html",
+              "RelativeToolTip": "ElsaStudio\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-17T07:16:11.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ElsaServer",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj",
+              "RelativeDocumentMoniker": "ElsaServer\\ElsaServer.csproj",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj",
+              "RelativeToolTip": "ElsaServer\\ElsaServer.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T07:11:57.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ElsaServer\\WeatherForecast.cs",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\WeatherForecast.cs",
+              "RelativeToolTip": "ElsaServer\\WeatherForecast.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:53:52.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ElsaServer\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ElsaServer\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T06:51:48.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\Program.cs",
+              "RelativeDocumentMoniker": "ElsaServer\\Program.cs",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\Program.cs",
+              "RelativeToolTip": "ElsaServer\\Program.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAQwJAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:18:35.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Program.cs",
+              "RelativeDocumentMoniker": "ElsaStudio\\Program.cs",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Program.cs",
+              "RelativeToolTip": "ElsaStudio\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T05:20:35.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\appsettings.json",
+              "RelativeDocumentMoniker": "ElsaServer\\appsettings.json",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\appsettings.json",
+              "RelativeToolTip": "ElsaServer\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T05:37:25.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationManagementController.cs",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\Controllers\\ApplicationManagementController.cs",
+              "RelativeDocumentMoniker": "ElsaServer\\Controllers\\ApplicationManagementController.cs",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\Controllers\\ApplicationManagementController.cs",
+              "RelativeToolTip": "ElsaServer\\Controllers\\ApplicationManagementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:05:24.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ElsaServer.csproj",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj",
+              "RelativeDocumentMoniker": "ElsaServer\\ElsaServer.csproj",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\ElsaServer.csproj",
+              "RelativeToolTip": "ElsaServer\\ElsaServer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T05:33:24.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\Pages\\Counter.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Counter.razor",
+              "RelativeToolTip": "ElsaStudio\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:42:45.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ElsaServer\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ElsaServer\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T06:37:10.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\Pages\\Index.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Index.razor",
+              "RelativeToolTip": "ElsaStudio\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:43:21.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ElsaStudio.csproj",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\ElsaStudio.csproj",
+              "RelativeDocumentMoniker": "ElsaStudio\\ElsaStudio.csproj",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\ElsaStudio.csproj",
+              "RelativeToolTip": "ElsaStudio\\ElsaStudio.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T05:32:50.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\Pages\\Home.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Home.razor",
+              "RelativeToolTip": "ElsaStudio\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:42:56.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\Pages\\Weather.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Pages\\Weather.razor",
+              "RelativeToolTip": "ElsaStudio\\Pages\\Weather.razor",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:43:46.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\App.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\App.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\App.razor",
+              "RelativeToolTip": "ElsaStudio\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:44:31.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\_Imports.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\_Imports.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\_Imports.razor",
+              "RelativeToolTip": "ElsaStudio\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:44:54.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "ElsaStudio\\Layout\\NavMenu.razor.css",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "ElsaStudio\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-17T05:42:23.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "ElsaStudio\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:41:56.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "ElsaStudio\\Layout\\MainLayout.razor.css",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "ElsaStudio\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-17T05:41:25.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "ElsaStudio\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaStudio\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "ElsaStudio\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:40:27.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "ElsaServer\\Pages\\_Host.cshtml",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "ElsaServer\\Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T05:38:37.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ElsaServerAndStudio\\ElsaServer\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ElsaServer\\appsettings.Development.json",
+              "ToolTip": "D:\\ElsaServerAndStudio\\ElsaServer\\appsettings.Development.json",
+              "RelativeToolTip": "ElsaServer\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T05:36:23.917Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
