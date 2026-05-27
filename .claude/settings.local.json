@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build *)",
+      "Bash(tasklist)",
+      "Bash(cd /tmp)",
+      "Bash(cp \"C:/Users/KongaShravani/.nuget/packages/elsa.studio.shell/3.5.0/elsa.studio.shell.3.5.0.nupkg\" .)",
+      "Bash(unzip -l elsa.studio.shell.3.5.0.nupkg)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:5171/swagger/v1/swagger.json\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:5171/swagger\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://localhost:7029/swagger\" -k)",
+      "Bash(curl -s -L -k \"https://localhost:7029/swagger\")",
+      "Bash(curl -s -k \"https://localhost:7029/swagger/v1/swagger.json\")",
+      "Bash(curl -s -L -k \"https://localhost:7029/\")",
+      "Bash(taskkill /PID 25384 /F)",
+      "Bash(cmd *)",
+      "Bash(powershell -NoProfile -Command \"Stop-Process -Id 25384 -Force\")",
+      "Bash(powershell -NoProfile -Command \"Get-Process -Id 25384 -ErrorAction SilentlyContinue | Format-Table Id,Name\")",
+      "Bash(powershell *)",
+      "Bash(dotnet run *)",
+      "Bash(curl -s -k \"https://localhost:7029/workflows\")",
+      "Bash(grep -A 30 \"<group targetFramework=\\\\\"net9.0\\\\\"\" echo \"---labels---\" cat \"C:/Users/KongaShravani/.nuget/packages/elsa.labels/3.5.3/elsa.labels.nuspec\")",
+      "Bash(curl -s -o /dev/null -w 'GET /bulk/workflow-instances/count: %{http_code}\\\\n' http://localhost:5171/elsa/api/bulk/workflow-instances/count -H 'Authorization: ApiKey 00000000-0000-0000-0000-000000000000')",
+      "Bash(curl -s -o /dev/null -w 'GET /workflow-definitions?page=0&pageSize=1: %{http_code}\\\\n' 'http://localhost:5171/elsa/api/workflow-definitions?page=0&pageSize=1' -H 'Authorization: ApiKey 00000000-0000-0000-0000-000000000000')",
+      "Bash(curl -s -o /dev/null -w 'GET /labels \\(list\\): %{http_code}\\\\n' http://localhost:5171/elsa/api/labels -H 'Authorization: ApiKey 00000000-0000-0000-0000-000000000000')",
+      "Bash(curl -s -o /dev/null -w 'GET /activity-execution-contexts: %{http_code}\\\\n' http://localhost:5171/elsa/api/activity-execution-contexts -H 'Authorization: ApiKey 00000000-0000-0000-0000-000000000000')",
+      "Bash(curl -s -o /dev/null -w 'GET /triggers: %{http_code}\\\\n' http://localhost:5171/elsa/api/triggers -H 'Authorization: ApiKey 00000000-0000-0000-0000-000000000000')",
+      "Bash(curl -s \"http://localhost:5171/elsa/api/descriptors/activities\" -H \"Authorization: ApiKey 00000000-0000-0000-0000-000000000000\")",
+      "Read(//c/Users/KongaShravani/.claude/**)",
+      "Read(//d/Workflows/**)",
+      "Read(//d//**)",
+      "Bash(dotnet package *)",
+      "Bash(dotnet restore *)",
+      "Read(//c/Users/KongaShravani/.nuget/packages/elsa.http/**)",
+      "Read(//c/Users/KongaShravani/.nuget/packages/elsa.javascript/3.5.3/lib/**)",
+      "Read(//c/Users/KongaShravani/.nuget/packages/elsa.csharp/3.5.3/lib/**)",
+      "WebSearch",
+      "WebFetch(domain:docs.elsaworkflows.io)"
+    ]
+  },
+  "spinnerTipsEnabled": true
+}

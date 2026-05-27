@@ -1,0 +1,12 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+wwwroot\icon-192.png
+wwwroot\index.html
+wwwroot\sample-data\weather.json
+D:\ElsaServerAndStudio\ElsaStudio\wwwroot\css\app.css
+D:\ElsaServerAndStudio\ElsaStudio\wwwroot\css\bootstrap\bootstrap.min.css
+D:\ElsaServerAndStudio\ElsaStudio\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\ElsaServerAndStudio\ElsaStudio\wwwroot\index.html
+D:\ElsaServerAndStudio\ElsaStudio\wwwroot\sample-data\weather.json
